@@ -1,0 +1,69 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.header {
+  height: 56px;
+  flex-shrink: 0;
+  background: var(--mantine-color-body);
+  border-bottom: 1px solid var(--mantine-color-default-border);
+}
+
+.summary {
+  flex-shrink: 0;
+  background: var(--mantine-color-body);
+  border-bottom: 1px solid var(--mantine-color-default-border);
+}
+
+.main {
+  flex: 1;
+  min-height: 0;
+}
+
+.workspace {
+  height: 100%;
+  padding: 10px;
+}
+
+.footer {
+  height: 28px;
+  flex-shrink: 0;
+  background: var(--mantine-color-body);
+  border-top: 1px solid var(--mantine-color-default-border);
+}
+
+.separator {
+  position: relative;
+  flex: 0 0 10px;
+  outline: none;
+}
+
+.separator::after {
+  content: "";
+  position: absolute;
+  border-radius: 2px;
+  background: transparent;
+  transition: background 120ms ease;
+}
+
+.separator[aria-orientation="vertical"]::after {
+  top: 30%;
+  bottom: 30%;
+  left: 4px;
+  width: 2px;
+}
+
+.separator[aria-orientation="horizontal"]::after {
+  left: 30%;
+  right: 30%;
+  top: 4px;
+  height: 2px;
+}
+
+.separator:hover::after,
+.separator:focus-visible::after,
+.separator[data-separator="active"]::after {
+  background: var(--mantine-primary-color-filled);
+}

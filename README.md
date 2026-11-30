@@ -6,7 +6,11 @@ and a React + TypeScript + Vite frontend.
 ## Layout
 
 ```
-src/                 React frontend (Vite)
+src/                 React frontend (Vite + Mantine)
+  services/scanService.ts  Data boundary: ScanService interface + mock data
+  store/useScanStore.ts    App state (zustand): scan status, selection, zoom
+  types/scan.ts            Data contracts shared with the Rust backend
+  components/              Header, folder tree, file types, treemap, …
 src-tauri/           Rust backend
   src/lib.rs         Tauri commands & app setup — add backend features here
   tauri.conf.json    App/window/bundle config

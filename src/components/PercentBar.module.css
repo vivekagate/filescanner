@@ -1,0 +1,26 @@
+.root {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.track {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-4));
+}
+
+.fill {
+  height: 100%;
+  border-radius: 3px;
+  background: var(--mantine-primary-color-filled);
+}
+
+.label {
+  width: 40px;
+  text-align: right;
+  flex-shrink: 0;
+}

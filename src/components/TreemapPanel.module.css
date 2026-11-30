@@ -1,0 +1,59 @@
+.crumbs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  /* Keep the deepest (current) crumb visible when the path is long. */
+  direction: rtl;
+  justify-content: flex-end;
+}
+
+.crumbs > * {
+  direction: ltr;
+}
+
+.crumb {
+  font-size: var(--mantine-font-size-xs);
+  color: var(--mantine-color-dimmed);
+  padding: 2px 6px;
+  border-radius: var(--mantine-radius-sm);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.crumb:hover {
+  color: var(--mantine-color-text);
+  background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-5));
+}
+
+.crumb[data-current] {
+  color: var(--mantine-color-text);
+  font-weight: 600;
+}
+
+.crumbSep {
+  color: var(--mantine-color-dimmed);
+  flex-shrink: 0;
+}
+
+.canvasWrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  max-width: 280px;
+  z-index: 3;
+}

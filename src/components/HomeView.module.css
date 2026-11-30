@@ -1,0 +1,22 @@
+.cardButton {
+  display: block;
+  border-radius: var(--mantine-radius-md);
+}
+
+.cardButton:focus-visible {
+  outline: 2px solid var(--mantine-primary-color-filled);
+  outline-offset: 2px;
+}
+
+.card {
+  transition: border-color 120ms ease, box-shadow 120ms ease, transform 120ms ease;
+}
+
+.cardButton:hover .card {
+  border-color: var(--mantine-primary-color-filled);
+  box-shadow: var(--mantine-shadow-sm);
+}
+
+.cardButton:active .card {
+  transform: translateY(1px);
+}

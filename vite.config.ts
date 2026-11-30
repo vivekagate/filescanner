@@ -7,6 +7,8 @@ const host = process.env.TAURI_DEV_HOST;
 // https://vite.dev/config/
 export default defineConfig(() => ({
   plugins: [react()],
+  // Desktop app: one bundle is fine, Mantine + icons exceed the default web hint.
+  build: { chunkSizeWarningLimit: 2000 },
 
   // Vite options tailored for Tauri development and only applied in `tauri dev` or `tauri build`
   //
