@@ -40,7 +40,7 @@ export function FileTypesPanel() {
     {
       key: "extension",
       title: "Type",
-      width: 96,
+      width: 84,
       sortable: true,
       render: (t) => (
         <Group gap={8} wrap="nowrap">
@@ -54,7 +54,7 @@ export function FileTypesPanel() {
     {
       key: "description",
       title: "Description",
-      width: 120,
+      width: 100,
       grow: true,
       sortable: true,
       render: (t) => (
@@ -66,14 +66,14 @@ export function FileTypesPanel() {
     {
       key: "percent",
       title: "%",
-      width: 110,
+      width: 96,
       render: (t) => <PercentBar value={t.bytes / total} color={colors.get(t.extension)} />,
     },
-    { key: "bytes", title: "Size", width: 84, align: "right", sortable: true, render: (t) => formatBytes(t.bytes) },
+    { key: "bytes", title: "Size", width: 76, align: "right", sortable: true, render: (t) => formatBytes(t.bytes) },
     {
       key: "fileCount",
       title: "Files",
-      width: 72,
+      width: 60,
       align: "right",
       sortable: true,
       render: (t) => formatNumber(t.fileCount),
